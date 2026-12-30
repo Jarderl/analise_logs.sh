@@ -1,3 +1,6 @@
+![Infográfico - Análise de Logs de Segurança em Bash](./infografico.png)
+
+
 # Script de Análise de Logs de Segurança (Bash)
 
 Script simples desenvolvido em Shell Script utilizando comandos nativos do Linux (`grep`, `cut`, `sort`, `uniq`, `head`, `tail`) para identificar possíveis ataques e comportamentos suspeitos em arquivos de log de servidores web.
