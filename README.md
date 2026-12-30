@@ -41,7 +41,3 @@ O objetivo é demonstrar **como diferentes ferramentas e métodos se comportam e
 - netcat (nc)
 - Permissões de sudo (para hping3)
 
-Instalação dos requisitos (Debian/Ubuntu):
-```bash
-sudo apt update
-sudo apt install hping3 netcat -y
