@@ -1,4 +1,3 @@
-cat << 'EOF' > README.md
 # Script de Análise de Logs de Segurança (Bash)
 
 Script simples desenvolvido em Shell Script utilizando comandos nativos do Linux (`grep`, `cut`, `sort`, `uniq`, `head`, `tail`) para identificar possíveis ataques e comportamentos suspeitos em arquivos de log de servidores web.
@@ -20,5 +19,4 @@ Script simples desenvolvido em Shell Script utilizando comandos nativos do Linux
 chmod +x analise_logs.sh
 ./analise_logs.sh
 ```
-EOF
 
