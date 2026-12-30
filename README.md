@@ -1,43 +1,24 @@
-# 🔎 Tool-Work — Network Scan Toolkit
+cat << 'EOF' > README.md
+# Script de Análise de Logs de Segurança (Bash)
 
-Ferramenta em **Bash** para estudos de **varredura de rede**, **port scanning** e **descoberta de hosts**, utilizando diferentes técnicas e utilitários do sistema Linux.
+Script simples desenvolvido em Shell Script utilizando comandos nativos do Linux (`grep`, `cut`, `sort`, `uniq`, `head`, `tail`) para identificar possíveis ataques e comportamentos suspeitos em arquivos de log de servidores web.
 
-> ⚠️ **Aviso legal:** este projeto é destinado **exclusivamente para fins educacionais**, laboratórios próprios e ambientes autorizados. O uso em redes de terceiros sem permissão pode ser ilegal.
+## Funcionalidades
+1. Detecção de tentativas de XSS (Cross-Site Scripting)
+2. Detecção de tentativas de SQL Injection
+3. Varredura de diretórios (Directory Traversal)
+4. Identificação de User-Agents de scanners conhecidos
+5. Acesso a arquivos sensíveis (`.env`, `.git`, `.htaccess`, `.bak`)
+6. Detecção de força bruta por volume de erros `404`
+7. Primeiro e último acesso de um IP suspeito
+8. Levantamento de User-Agents por IP
+9. Contagem total de requisições por IP
+10. Busca por acesso a um arquivo específico
 
----
-
-## 📌 Sobre o Projeto
-
-O **Tool-Work** reúne, em um único script, múltiplas abordagens para:
-
-- Port Scan
-- Ping Sweep
-- Descoberta de hosts ativos
-- Comparação de técnicas de varredura
-
-O objetivo é demonstrar **como diferentes ferramentas e métodos se comportam em cenários reais**, auxiliando no aprendizado de redes, segurança ofensiva e defensiva.
-
----
-
-## 🧠 Técnicas Utilizadas
-
-- **Hping3**
-  - Port Scan TCP SYN
-  - Ping Sweep (ICMP)
-- **Netcat (nc)**
-  - Port Scan
-  - Descoberta de hosts por porta específica
-- **/dev/tcp/**
-  - Ping Sweep
-  - Port Scan sem ferramentas externas
-
----
-
-## ⚙️ Requisitos
-
-- Linux
-- Bash
-- hping3
-- netcat (nc)
-- Permissões de sudo (para hping3)
+## Como usar
+```bash
+chmod +x analise_logs.sh
+./analise_logs.sh
+```
+EOF
 
